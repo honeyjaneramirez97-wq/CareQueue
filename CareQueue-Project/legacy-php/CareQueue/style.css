@@ -1,0 +1,258 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --maroon: #ac1010;
+    --dark-maroon: #ac1010;
+    --light-maroon: #f8eeee;
+    --white: #ffffff;
+    --background: #f8f5f5;
+    --text: #292323;
+    --muted: #817777;
+    --border: #e8dddd;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--background);
+    color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+/* MAIN LOGIN CONTAINER */
+.login-container {
+    width: 100%;
+    max-width: 1000px;
+    min-height: 620px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: var(--white);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 15px 50px rgba(80, 0, 0, 0.10);
+}
+
+/* LEFT BRAND SECTION */
+.brand-section {
+    background: var(--maroon);
+    color: var(--white);
+    padding: 55px 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* HIDE LOGO */
+.brand-logo {
+    display: none;
+}
+
+.brand-section h1 {
+    font-size: 35px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.brand-section > p {
+    color: #f1dede;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* BRAND MESSAGE */
+.brand-message {
+    margin-top: 105px;
+}
+
+.brand-message h2 {
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.brand-message p {
+    color: #f1dede;
+    line-height: 1.8;
+    font-size: 14px;
+    max-width: 300px;
+}
+
+/* RIGHT FORM SECTION */
+.form-section {
+    padding: 65px 55px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.welcome-label {
+    color: var(--maroon);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.form-header h2 {
+    font-size: 27px;
+    margin: 13px 0 9px;
+}
+
+.form-header p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 32px;
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form > label {
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+input,
+select {
+    width: 100%;
+    height: 48px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0 14px;
+    font-size: 13px;
+    font-family: inherit;
+    outline: none;
+    margin-bottom: 22px;
+    background: var(--white);
+    color: var(--text);
+}
+
+input:focus,
+select:focus {
+    border-color: var(--maroon);
+    box-shadow: 0 0 0 3px rgba(128, 0, 0, 0.08);
+}
+
+input::placeholder {
+    color: #aaa0a0;
+}
+
+/* FORM OPTIONS */
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: -5px 0 25px;
+    font-size: 11px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--muted);
+}
+
+.remember input {
+    width: 14px;
+    height: 14px;
+    margin: 0;
+    accent-color: var(--maroon);
+}
+
+/* LINKS */
+a {
+    color: var(--maroon);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* LOGIN BUTTON */
+.login-button {
+    height: 49px;
+    border: none;
+    border-radius: 8px;
+    background: var(--maroon);
+    color: var(--white);
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.login-button:hover {
+    background: var(--dark-maroon);
+    transform: translateY(-1px);
+}
+
+/* REGISTER TEXT */
+.register-text {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.demo-note {
+    text-align: center;
+    color: var(--muted);
+    font-size: 10px;
+    margin-top: 35px;
+    line-height: 1.5;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 760px) {
+    body {
+        padding: 15px;
+    }
+
+    .login-container {
+        max-width: 470px;
+        grid-template-columns: 1fr;
+    }
+
+    .brand-section {
+        padding: 30px;
+    }
+
+    .brand-message {
+        margin-top: 35px;
+    }
+
+    .brand-message h2 {
+        font-size: 22px;
+    }
+
+    .form-section {
+        padding: 35px 28px;
+    }
+}
+
+@media (max-width: 380px) {
+    .form-options {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .brand-section h1 {
+        font-size: 29px;
+    }
+}

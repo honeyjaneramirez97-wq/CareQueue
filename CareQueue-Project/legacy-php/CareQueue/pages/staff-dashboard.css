@@ -1,0 +1,127 @@
+
+/* STAFF DASHBOARD ADDITIONAL STYLES */
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.staff-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+.staff-table th {
+    text-align: left;
+    color: var(--muted);
+    background: #faf7f7;
+    font-size: 10px;
+    padding: 14px 12px;
+    font-weight: 700;
+}
+
+.staff-table td {
+    padding: 16px 12px;
+    border-bottom: 1px solid var(--border);
+    font-size: 11px;
+}
+
+.staff-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.table-button {
+    border: none;
+    background: var(--light-maroon);
+    color: var(--maroon);
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.table-button:hover {
+    background: var(--maroon);
+    color: var(--white);
+}
+
+.waiting-status {
+    background: #fff4dc;
+    color: #ac1010;
+}
+
+.muted-text {
+    color: var(--muted);
+    font-size: 10px;
+}
+
+.queue-summary {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.queue-current,
+.queue-next {
+    padding: 22px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.queue-current {
+    background: var(--light-maroon);
+}
+
+.queue-next {
+    background: #f6f4f4;
+}
+
+.queue-current span,
+.queue-next span {
+    font-size: 9px;
+    color: var(--muted);
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+.queue-current h1,
+.queue-next h1 {
+    font-size: 32px;
+    margin: 10px 0;
+    color: var(--maroon);
+}
+
+.queue-current p,
+.queue-next p {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+#walkins .booking-form {
+    grid-template-columns: 1fr 1fr auto;
+}
+
+#walkins .booking-form .primary-button {
+    grid-column: auto;
+    background: var(--maroon);
+    color: var(--white);
+    align-self: end;
+}
+
+@media (max-width: 760px) {
+    .queue-summary {
+        grid-template-columns: 1fr;
+    }
+
+    #walkins .booking-form {
+        grid-template-columns: 1fr;
+    }
+
+    #walkins .booking-form .primary-button {
+        grid-column: 1 / -1;
+        justify-self: stretch;
+    }
+}

@@ -1,0 +1,21 @@
+# Dependencies
+**/node_modules/
+
+# Build files
+**/dist/
+**/dist-ssr/
+
+# Environment variables and secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Nested Git backup
+**/.git-backup/
+
+# Logs
+**/*.log
+
+# Editor files
+**/.vscode/
+**/.idea/

@@ -1,0 +1,101 @@
+
+.doctor-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.doctor-table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+}
+
+.doctor-table th {
+    text-align: left;
+    color: var(--muted);
+    background: #faf7f7;
+    font-size: 10px;
+    padding: 14px 12px;
+    font-weight: 700;
+}
+
+.doctor-table td {
+    padding: 16px 12px;
+    border-bottom: 1px solid var(--border);
+    font-size: 11px;
+}
+
+.doctor-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.view-button {
+    border: none;
+    background: var(--light-maroon);
+    color: var(--maroon);
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.view-button:hover {
+    background: var(--maroon);
+    color: white;
+}
+
+.status.serving {
+    background: #e8f2ff;
+    color: #2563a6;
+}
+
+.status.waiting {
+    background: #fff4dc;
+    color: #ac1010;
+}
+
+.consultation-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 16px;
+    align-items: end;
+}
+
+.consultation-form .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.consultation-form label {
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.consultation-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    background: white;
+    font-size: 12px;
+}
+
+.consultation-form .primary-button {
+    border: none;
+    background: var(--maroon);
+    color: white;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+    .consultation-form {
+        grid-template-columns: 1fr;
+    }
+
+    .consultation-form .primary-button {
+        width: 100%;
+    }
+}
