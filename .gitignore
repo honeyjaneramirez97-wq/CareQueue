@@ -19,3 +19,6 @@
 # Editor files
 **/.vscode/
 **/.idea/
+
+# Exclude temporary Brave Browser files
+/Software/Brave-Browser/
